@@ -510,6 +510,24 @@
         "minute": "speak_min_{m}"
       },
       "order": 15
+    },
+    {
+      "id": "it_leda",
+      "lang": "it",
+      "version": 1,
+      "clips": 59,
+      "url": "https://yrift.github.io/blip-packs/it/it_leda_v1.zip",
+      "preview": "https://yrift.github.io/blip-packs/it/it_leda_preview.wav",
+      "size": 2807234,
+      "sha256": "bf4501b1a739ff0c2158990d9c1c02888de4d77ffa4c889bdadc7278c3b52bbc",
+      "label": "Italiano · Donna",
+      "voice": "Leda",
+      "minAppBuild": 174,
+      "chain": {
+        "head": "speak_h_{h}",
+        "minute": "speak_min_{m}"
+      },
+      "order": 16
     }
   ]
 }

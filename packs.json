@@ -528,6 +528,24 @@
         "minute": "speak_min_{m}"
       },
       "order": 16
+    },
+    {
+      "id": "pl_leda",
+      "lang": "pl",
+      "version": 1,
+      "clips": 59,
+      "url": "https://yrift.github.io/blip-packs/pl/pl_leda_v1.zip",
+      "preview": "https://yrift.github.io/blip-packs/pl/pl_leda_preview.wav",
+      "size": 3114969,
+      "sha256": "98989d500a231f6d98f6c3404d86398d04f3f16c42c84f6b8aed899157aab607",
+      "label": "Polski · Kobieta",
+      "voice": "Leda",
+      "minAppBuild": 174,
+      "chain": {
+        "head": "speak_h_{h}",
+        "minute": "speak_min_{m}"
+      },
+      "order": 17
     }
   ]
 }

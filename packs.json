@@ -546,6 +546,23 @@
         "minute": "speak_min_{m}"
       },
       "order": 17
+    },
+    {
+      "id": "jingle_bells",
+      "lang": "",
+      "version": 1,
+      "url": "https://yrift.github.io/blip-packs/seasonal/jingle_bells_v1.zip",
+      "preview": "https://yrift.github.io/blip-packs/seasonal/jingle_bells_preview.wav",
+      "size": 8190965,
+      "sha256": "a4f0ad3faf04c799449463ccc35a694186e9d5407e959556dc4916a5c54c4061",
+      "label": "Jingle Bells",
+      "voice": "New Year · sleigh bells",
+      "minAppBuild": 174,
+      "chain": {
+        "head": "speak_h_{h}",
+        "minute": "speak_min_{m}"
+      },
+      "order": 18
     }
   ]
 }
